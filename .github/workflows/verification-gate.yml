@@ -19,7 +19,7 @@ permissions: {}
 
 env:
   POLICY_REPO: aidd-assurance-lab/gate-policy           # the protected policy repository
-  POLICY_SHA: "0000000000000000000000000000000000000000" # the approved policy commit
+  POLICY_SHA: "efc51312faf21d28b01ebe478504c6f03a157495" # the approved policy commit
   POLICY_DIR: gate
   CRITERIA_DIR: assurance/acceptance                     # owner-approved criteria in the target repository
   IMPL_DIR: src
